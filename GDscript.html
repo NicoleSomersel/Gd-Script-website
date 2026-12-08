@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>GDScripting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="logo" class="header">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gdscript.html">GDScripting</a>
+            <a href="contact.html">Contact</a>
+        </nav> 
+    </header>
+        <div class="flex-main">
+            <div class="left-aside"> 
+                <h2>Godot showcase reel</h2>
+                    <video width = "200px" controls>
+                    <source src="godot-engine--2026-showreel.mp4" type="video/mp4">
+                    Your browser doesn't support embedded video.
+                    <a href="https://files.catbox.moe/kow62v.mp4">Download the video</a> instead.
+                </video><br>
+                <b>Some well known-games made with Godot:</b>
+                <ol>
+                    <li>Slay the Spire 2 </li>
+                    <li>KinitoPET</li>
+                    <li>Buckshot Roulette</li>
+                    <li>Brotato</li>
+                    <li>Halls of Torment</li>
+                </ol>
+                <h3>Features of Godot</h3>
+                <p>Godot has many features that make it a great game engine for indie developers and hobbyists alike. Some of these features include:</p>
+                <ul>
+                    <li>cross platform support</li>
+                    <li>script editor in the game engine</li>
+                    <li>Easy to learn scripting language</li>
+                    <li>Free and open-source</li>
+                    <li>Very fast rendering and loading times</li>
+                </ul>
+                <button type="button" id="showcase-btn">Showcase</button>
+                <div id="showcase-content" style="display: none; padding: 10px;">
+                    <p>Check out the showcase reel above to see some of the amazing games made with Godot!</p>
+                </div>
+                <h3>Favorite Games made with Godot</h3>
+                <label for="game-input">Enter a game name:</label>
+                <input type="text" id="game-input" placeholder="Enter a game name">
+                <button type="button" id="add-game-btn">Add Game</button>
+                <ul id="game-list"></ul>
+            </div>
+
+        <div class="content">
+            <img src="Godot.webp" alt="" width="200px" height="200px">
+            <h1>Before You Start</h1>
+            <p>Before you start learning GDScripting,
+            you should have a basic understanding of programming concepts and logic. 
+            If you are new to programming, I recommend learning introductory Computer Science courses through youtube.</p>
+                <h2>What is GDScripting?</h2>
+                <p>
+                    GDscript is Godot's Scripting language, Kind of like how Unity has C# for their scripting. 
+                    GDscript takes elements from Python and C# to make it easy to learn and use. 
+                    It is a high-level, dynamically typed programming language that
+                    is designed to be easy to read and write. It is used to create game 
+                    logic, control game objects, and handle user input in Godot games. 
+                </p>
+                <img src="godotscript.png" alt="how GDscript looks in hierarchy">
+                <p>the small scroll logo is what you see when you look at the hierarchy panel in Godot. This is the script, the one with the green plus means to create a new script and the blank one on our player parent node means that a script is connected to that object.</p>
+
+                <h3>Basic example</h3>
+                <img src="godotexample basic.png" alt="Basic movement function in GDscript">
+                <p>this image shows a basic movement function written in GDscript for a 2D game</p>
+                <p>extends CharacterBody2D means that the script is attached to our parent node, CharacterBody2D and inherits its properties and methods. @export var just makes our variable acessible in insepctor to edit freely.
+                    _process(delta: float) -> void is a built in function in godot, it runs for every single frame in game.
+                    delta if a small fraction of a second, multiplying by it ensures that the movement for players is the same no matter how strong or weak the system is.
+                    void means that nothing is returned after the function is executed.
+                    rotate(get_angle_to(get_global_mouse_position())) just rotates the player to the mouse position.
+                    var input_Dir = Input.get_vector(....) just means that the engine looks at the four actions at once and returns a vector value that is used to move the player in the direction of the input.
+                    velocity is built into the CharacterBody2D node, it is used to track how fast to move the player in the direction of the input.
+                    move_and_slide() is another built in function in which it takes our velocity and actually moves our player from the value in velocity.
+                </p>
+                <h3>resources to understanding GDscript</h3>
+                <p>You can better understand GDscript by reading the engines documentation.</p>
+                <a href="https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/index.html" target="_blank">Godot Documentation</a>
+        </div>
+
+    <footer><p>&copy; 2026 Nicole Somersel.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

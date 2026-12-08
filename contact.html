@@ -1,70 +1,104 @@
 <!DOCTYPE html>
 <html lang='en'>
-<div clasa="flex-main">
     <head>
         <meta charset ="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>How to Contact Me</title>
         <link rel="stylesheet" href="style.css">
     </head>
-</div>
+
 
 
 <body>
     <header id="logo" class="header">
         <nav>
             <a href="index.html">Home</a>
-            <a href="about.html">About</a>
+            <a href="gdscript.html">GDScripting</a>
             <a href="contact.html">Contact</a>
         </nav> 
     </header>
     <h1>Contact</h1>
     <h2>How to contact me</h2>
-    <main>
-        <ol>
-        <!--Link for Email-->
-        <li>Want to chat more? Email me!: <a href="mailto: nsomersel@albany.edu"> School Email</a></li>
-        <!--External absolute link-->
-        <li>Check this out!: <a href="https://github.com/NicoleSomersel" target="_blank">My own Blog (Link is my github for now till i get it set up lol)</a></li>
-        </ol>
-        <!--Form! I might use this in my own personal site tbh as a guestbook of sorts. Maybe in future make it more forum like where questions that have been answered will show?-->
-    <h3>Other Ways to contact me</h3>
-        <div class="content">
-        <form action="#" method="post">
-            <fieldset>
-                <legend>Message board</legend>
-                <p>
-                    <label for="name">Name:</label><br>
-                    <input type="text" id="name" name="name" required>
-                </p>
-                <p>
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email">
-                </p>
+        <div class="flex-main">
+            <div class="left-aside"> 
+                <h2>Godot showcase reel</h2>
+                    <video width = "200px" controls>
+                    <source src="godot-engine--2026-showreel.mp4" type="video/mp4">
+                    Your browser doesn't support embedded video.
+                    <a href="https://files.catbox.moe/kow62v.mp4">Download the video</a> instead.
+                </video><br>
+                <b>Some well known-games made with Godot:</b>
+                <ol>
+                    <li>Slay the Spire 2 </li>
+                    <li>KinitoPET</li>
+                    <li>Buckshot Roulette</li>
+                    <li>Brotato</li>
+                    <li>Halls of Torment</li>
+                </ol>
+                <h3>Features of Godot</h3>
+                <p>Godot has many features that make it a great game engine for indie developers and hobbyists alike. Some of these features include:</p>
+                <ul>
+                    <li>cross platform support</li>
+                    <li>script editor in the game engine</li>
+                    <li>Easy to learn scripting language</li>
+                    <li>Free and open-source</li>
+                    <li>Very fast rendering and loading times</li>
+                </ul>
+                <button type="button" id="showcase-btn">Showcase</button>
+                <div id="showcase-content" style="display: none; padding: 10px;">
+                    <p>Check out the showcase reel above to see some of the amazing games made with Godot!</p>
+                </div>
+                <h3>Favorite Games made with Godot</h3>
+                <label for="game-input">Enter a game name:</label>
+                <input type="text" id="game-input" placeholder="Enter a game name">
+                <button type="button" id="add-game-btn">Add Game</button>
+                <ul id="game-list"></ul>
+            </div>
 
-                <p>
-                    <label for="reason">Reason for Contacting Me:</label>
-                    <select id="reason" name="reason">
-                        <option value="question">Questions</option>
-                        <option value="Tech Support">Tech Support</option>
-                        <option value="Feedback">Feedback</option>
-                        <option value="Other">Other concerns</option>
-                    </select>
-                </p>
+        <main>
+        <h3>Other Ways to contact me</h3>
+            <div class="content">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Message board</legend>
+                    <p>
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
 
-                <p>
-                    <label for="message">Message:</label>
-                    <textarea id="message" name="message" rows="4"></textarea>
-                </p>
+                        <input type="email" id="email" name="email" required>
+                    </p>
 
-                <p>
-                    <input type="checkbox" id="updates" name="updates">
-                    <label for="updates"> Come Email me about future updates to this site</label>
-                </p>
-                <button type="submit">Send</button>
-        </form>
-    </main>
+                    <p>
+                        <label for="reason">Reason for Contacting Me:</label>
+                        <select id="reason" name="reason">
+                            <option value="question">Question on Godot engine</option>
+                            <option value="Tech Support">Debugging Support</option>
+                            <option value="Feedback">Playtesting</option>
+                            <option value="Other">GDscript questions</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="updates" name="updates">
+                        <label for="updates"> Want emails about future updates to this site</label>
+                    </p>
+                    <p id="message-display"></p>
+                    <button type="submit" id="submit-btn">Send</button>
+                </fieldset>
+            </form><br>
+            Want to chat more? Email me!: <a href="mailto: nsomersel@albany.edu"> School Email</a>
+            </main>
+
     </div>
     <footer><p>&copy; 2026 Nicole Somersel.</p></footer>
+    <script src="script.js"></script>
 </body>
 </html>

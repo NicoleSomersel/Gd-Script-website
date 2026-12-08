@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang='en'>
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" >
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Homepage</title>
     <link rel="stylesheet" href="style.css">
@@ -10,64 +10,98 @@
     <header id="logo" class="header">
         <nav>
             <a href="index.html">Home</a>
-            <a href="about.html">About</a>
+            <a href="gdscript.html">GDScripting</a>
             <a href="contact.html">Contact</a>
-            <a href="GDscript.html">GDScripting</a>
         </nav> 
     </header>
     <h1>Godot Game Engine and GDscript</h1>
 
-    <main>
-        <div class="flex-main">
-            <div class="left-aside"> 
-                <h2>Godot showcase reel</h2>
-                    <video width = "200px" controls alt="Godot 2026 showcase reel">
-                    <source src="https://files.catbox.moe/kow62v.mp4" type="video/mp4">
-                    <source src="https://files.catbox.moe/smpzlv.ogg" type="video/ogg">
-                    Your browser doesn't support embedded video.
-                    <a href="https://files.catbox.moe/kow62v.mp4">Download the video</a> instead.
-                </video>
-                <h3>What is Godot?</h3>
-                <p>Godot is a free open source game engine that lets you build 2D and 3D games.
-                    You can download the engine from this site: https://godotengine.org/.
-                </p>
-                <b>Some well known-games made with Godot:</b>
-                <ul>
-                    <li>Slay the Spire 2 </li>
-                    <li>KinitoPET</li>
-                    <li>Buckshot Roulette</li>
-                    <li>Brotato</li>
-                    <li>Halls of Torment</li>
-                </ul>
+    <div class="flex-main">
+        <div class="left-aside"> 
+            <h2>Godot showcase reel</h2>
+                <video width = "200px" controls>
+                <source src="godot-engine--2026-showreel.mp4" type="video/mp4">
+                Your browser doesn't support embedded video.
+                <a href="https://files.catbox.moe/kow62v.mp4">Download the video</a> instead.
+            </video><br>
+            <b>Some well known-games made with Godot:</b>
+            <ol>
+                <li>Slay the Spire 2 </li>
+                <li>KinitoPET</li>
+                <li>Buckshot Roulette</li>
+                <li>Brotato</li>
+                <li>Halls of Torment</li>
+            </ol>
+            <h3>Features of Godot</h3>
+            <p>Godot has many features that make it a great game engine for indie developers and hobbyists alike. Some of these features include:</p>
+            <ul>
+                <li>cross platform support</li>
+                <li>script editor in the game engine</li>
+                <li>Easy to learn scripting language</li>
+                <li>Free and open-source</li>
+                <li>Very fast rendering and loading times</li>
+            </ul>
+            <button type="button" id="showcase-btn">Showcase</button>
+            <div id="showcase-content" style="display: none; padding: 10px;">
+                <p>Check out the showcase reel above to see some of the amazing games made with Godot!</p>
             </div>
-            <div class="content"> 
-                <h2>Who this site is for</h2>
-                <p>If you are a game developer who is looking for a free and easy to learn alternative to the big name game engines like unity, contruct, and unreal, then this site is for you!</p>
-                <h3> Purpose of this site</h3>
-                <p>
-                    This site strives to present the <strong> basics</strong> of Godot and it's scripting language to help <b>new</b> game developers and indie devs. I want this to be a place that provides the help for Godot 
-                    that I didn't really have when I was starting the game engine.</p>
-                <img src="images/nightwing119.jpg" alt="Nightwing 119 cover" id="contentimg">
-                
-
-            </div>
-            <section>
-                <h2 id="interactive-heading">All things godot Related</h2>
-                <button id="visit-btn"> Current Visits to site :D: </button><br>
-                <label for="name-input">Enter your name :^:</label>
-                <input type="text" id="name-input" name="name">
-
-                <p id="greeting"></p>
-
-                <button id="add-btn"> Add to the site :D!: </button>
-                <button id="toggle-btn">Toggle to say that Godot is better than Unity</button>
-
-                <div id="idea-list"></div><br>
-
-            </section>
+            <h3>Favorite Games made with Godot</h3>
+            <label for="game-input">Enter a game name:</label>
+            <input type="text" id="game-input" placeholder="Enter a game name">
+            <button type="button" id="add-game-btn">Add Game</button>
+            <ul id="game-list"></ul>
         </div>
-    </main>
-    <footer><p>&copy; 2026 Nicole Somersel.</p></footer>
-    <script src="script.js"></script>
+
+
+        <div class="content"> 
+            <h2>Who this site is for</h2>
+            <p>If you are a game developer who is looking for a free and easy to learn alternative to the big name game engines like unity, contruct, and unreal, then this site is for you!</p>
+            <h3> Purpose of this site</h3>
+            <p>
+                This site strives to present the <strong> basics</strong> of Godot and it's scripting language to help <b>new</b> game developers and indie devs. I want this to be a place that provides the help for Godot 
+                that I didn't really have when I was starting the game engine.</p>
+            <h3>What is Godot?</h3>
+            <p>Godot is a free open source game engine that lets you build 2D and 3D games.
+                You can download the engine from this site: https://godotengine.org/.
+            </p>
+            <h3>Why Godot over Unity?</h3>
+            <p>
+                Godot offers a more accessible and beginner-friendly 
+                approach to game development, with a 
+                focus on simplicity and ease of use. 
+                Unlike Unity, which can be overwhelming for 
+                newcomers due to its extensive feature set and 
+                complex interface, Godot provides a streamlined 
+                experience that allows developers to get started 
+                quickly and efficiently.
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="3">Godot vs Unity:</th>
+                    </tr>
+                    <tr>
+                        <th>Engine</th>
+                        <th>Language</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Godot</td>
+                        <td>GDScript</td>
+                        <td>Free</td>
+                    </tr>
+                    <tr>
+                        <td>Unity</td>
+                        <td>C#</td>
+                        <td>Free with limitations</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+<footer><p>&copy; 2026 Nicole Somersel.</p></footer>
+<script src="script.js"></script>
 </body>
 </html>

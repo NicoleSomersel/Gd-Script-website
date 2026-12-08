@@ -1,0 +1,147 @@
+:root{
+    --font-heading: Tahoma, Arial, Helvetica;
+    --font-body: Georgia, "Times New Roman", serif;
+
+    --font-size: 15px;
+    --font-heading1: 1.6em;
+    --font-heading2: 1.3em;
+    --font-heading3: 1.2em;
+
+    --line-height: 1.6;
+
+    --surface: #000000;
+    --text: #ffffff;
+    --accent: #384dc4;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    font-family: var(--font-heading);
+    background-color: var(--surface);
+    color: var(--text);
+    padding: 10px;
+    text-align: center;
+}
+body{
+    overflow-x: hidden;
+    font-family: var(--font-body);
+    background-color: var(--surface);
+    color: var(--text);
+    line-height: var(--line-height);
+    font-size: var(--font-size);
+}
+h1{
+    font-size: var(--font-heading1);
+    font-family: var(--font-heading);
+}
+h2{
+    font-size: var(--font-heading2);
+    font-family: var(--font-heading);
+}
+h3{
+    font-size: var(--font-heading3);
+    font-family: var(--font-heading);
+}
+p{
+    max-width: 60ch;
+}
+nav{
+    background-color: var(--surface);
+    border-bottom: 4px solid var(--accent);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+    list-style: none;
+}
+nav a { 
+    color: var(--text);
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 12px;
+    text-decoration: underline;
+}
+nav a:hover { 
+    color: var(--accent);
+    text-decoration: underline;
+}
+footer{
+    background-color: var(--surface);
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 20px;
+    padding: 15px;
+    text-align: center;
+}
+.flex-main{
+    margin: 25px auto;
+    padding: 15px;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin:0 auto;
+    display: flex;
+}
+.content{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    min-width: 0;
+    white-space: normal;
+    border: 3px ridge var(--accent);
+    flex: 1;
+    padding: 15px;
+}
+.left-aside,.right-aside{
+    flex: 1 1 300px;
+    min-width: 300px;
+    border: 3px ridge var(--accent);
+    width: 100%;
+    padding: 15px;
+    overflow-wrap: break-word;
+}
+#logo{
+    max-width: 1200px;
+    height: auto;
+}
+#contentimg{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+@media (min-width: 768px){
+    .flex-main{
+        font-size: 17px;
+        }
+    h1{
+        font-size: 3rem;
+        }
+    .h2{
+        font-size: 2.5rem;
+        }
+    .h3{
+        font-size: 1.2em;
+        }
+}
+@media (min-width: 1024px){
+    body{
+        background-color: var(--surface);
+        }
+    .flex-main{
+        font-size: 9rem;
+        }
+    h1{
+        font-size: 3.5rem;
+        }
+    h2{
+        font-size: 2.5rem;
+        }
+    h3{
+        font-size: 1.8em;
+        }
+}
